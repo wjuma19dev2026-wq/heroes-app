@@ -1,0 +1,47 @@
+@font-face {
+	src: url('fonts/IosevkaCharron/IosevkaCharonMono-Regular.ttf') format('truetype');
+	font-family: 'IosevkaCharonMono';
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	src: url('fonts/IosevkaCharron/IosevkaCharonMono-Italic.ttf') format('truetype');
+	font-family: 'IosevkaCharonMono-Italic';
+	font-weight: 400;
+	font-style: italic;
+	font-display: swap;
+}
+
+@font-face {
+	src: url('fonts/IosevkaCharron/IosevkaCharonMono-Bold.ttf') format('truetype');
+	font-family: 'IosevkaCharonMono-Bold';
+	font-weight: 900;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	src: url('fonts/IosevkaCharron/IosevkaCharonMono-BoldItalic.ttf') format('truetype');
+	font-family: 'IosevkaCharonMono-BoldItalic';
+	font-weight: 900;
+	font-style: italic;
+	font-display: swap;
+}
+
+body {
+	font-family: 'IosevkaCharonMono';
+}
+
+.iosevka-italic {
+	font-family: 'IosevkaCharonMono-Italic';
+}
+
+.iosevka-bold {
+	font-family: 'IosevkaCharonMono-Bold';
+}
+
+.iosevka-bolditalic {
+	font-family: 'IosevkaCharonMono-BoldItalic';
+}
