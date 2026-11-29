@@ -1,6 +1,6 @@
 export const Navbar = () => {
 	return (
-		<nav className="navbar md:navbar-expand bg-1 fg-2">
+		<nav className="navbar md:navbar-expand bg-black theme-info">
 			<div className="container">
 				<a className="navbar-brand iosevka-bold" href="#">Heroes App</a>
 				<dialog className="drawer drawer-end" id="navbarText" aria-labelledby="navbarTextLabel">
