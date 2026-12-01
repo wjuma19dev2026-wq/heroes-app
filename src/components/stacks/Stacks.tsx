@@ -13,7 +13,7 @@ export default function Stacks() {
 					</div>
 					<div className="card-body">
 						<p className="iosevka-bold">25</p>
-						<div className="d-flex gap-3">
+						<div className="d-flex flex-wrap gap-3">
 							<span className="badge">18 heroes</span>
 							<span className="badge theme-danger">7 villanos</span>
 						</div>
