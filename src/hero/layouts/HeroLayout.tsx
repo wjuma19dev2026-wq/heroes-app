@@ -1,5 +1,5 @@
-import { Heroes, Stacks } from "@/components"
-import { Breadcrumb, Jumbotron, Navbar, Pagination } from "@/shared"
+import { Outlet } from "react-router"
+import { Jumbotron, Navbar, Pagination } from "@/shared"
 
 export const HeroLayout = () => {
 	return (
@@ -11,11 +11,8 @@ export const HeroLayout = () => {
 
 			<main className="container">
 
-				<Breadcrumb />
-
-				<Stacks />
-				
-				<Heroes />
+				{/*<Heroes />*/}
+				<Outlet />
 				
 			</main>
 

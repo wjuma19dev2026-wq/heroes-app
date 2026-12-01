@@ -3,7 +3,7 @@ import Hero from "./Hero";
 export default function Heroes() {
 	return (
 		<div className="row mt-5">
-			<div className="col-4">
+			<div className="sm:col-4 md:col-6"	>
 				
 				<Hero />
 			</div>

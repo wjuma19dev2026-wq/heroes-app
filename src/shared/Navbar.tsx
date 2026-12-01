@@ -1,3 +1,5 @@
+import { NavLink } from "react-router"
+
 export const Navbar = () => {
 	return (
 		<nav className="navbar md:navbar-expand bg-black theme-info">
@@ -7,10 +9,10 @@ export const Navbar = () => {
 					<div className="drawer-body">
 						<ul className="navbar-nav me-auto mb-2 md:mb-0">
 							<li className="nav-item">
-								<a className="nav-link active" aria-current="page" href="#">Inicio</a>
+								<NavLink to="/" className="nav-link">heroes</NavLink>
 							</li>
 							<li className="nav-item">
-								<a className="nav-link" href="#">Buscar heroe</a>
+								<NavLink to="/search" className="nav-link">buscar heroe</NavLink>
 							</li>
 						</ul>
 						<span className="navbar-text">
