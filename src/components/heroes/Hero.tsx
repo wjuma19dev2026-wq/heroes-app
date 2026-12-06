@@ -1,12 +1,18 @@
-export default function Hero() {
+import type { Hero } from "@/interfaces/hero.interface"
+
+type Props = {
+	hero: Hero
+}
+
+export default function Hero({ hero }: Props) {
 	return (
 		<div className="card">
 			<div className="position-relative">
-				<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_9Fc0fs8KhBSy4ZQgy4GvE7VYt5jfk-8JFufmpGvoiA&s=10" alt="heroe imagen" className=" img-thumbnail" />
+				<img src={hero.image} alt={`imagen de ${hero.alias}`} className=" img-thumbnail" />
 				<div className="d-flex flex-column justify-content-between p-2 align-items-between position-absolute w-100 min-h-100  top-0 bg-transparent">
 					<div className="p-5 d-flex justify-content-between">
-						<span className="badge text-capitalize">active</span>
-						<span className="badge theme-primary text-uppercase">dc</span>
+						<span className="badge text-capitalize">{hero.status}</span>
+						<span className="badge theme-primary text-uppercase">{hero.universe}</span>
 					</div>
 					<div className="p-5 mt-10 d-flex justify-content-end">
 						<button className="btn">
@@ -15,9 +21,9 @@ export default function Hero() {
 					</div>
 					<div className="bg-accent p-3 d-grid grid-rows-2 md:grid-cols-2">
 						<div>
-							<h3 className="m-0 iosevka-bold">Superman</h3>
-							<p className="m-0 iosevka-italic">Clark Kent</p>
-							<span className="badge badge-secondary">liga de la justicia</span>
+							<h3 className="m-0 iosevka-bold">{hero.alias}</h3>
+							<p className="m-0 iosevka-italic">{hero.name}</p>
+							<span className="badge badge-secondary">{hero.team}</span>
 						</div>
 						<div className="flex-column d-none lg:d-flex justify-content-start align-items-end mx-5">
 							<span className="badge theme-success badge-subtle">Hero</span>
@@ -26,7 +32,7 @@ export default function Hero() {
 				</div>	
 			</div>
 			<div className="card-body">
-				<p className="card-title mb-0">es un superhéroe perteneciente al grupo de cómics estadounidenses publicados por DC Comics. </p>
+				<p className="card-title mb-0">{hero.description}</p>
 				<div id="habilidades" className="row mt-5 gap-3">
 					<div className="col-6">
 						<label> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" className="bi bi-lightning-charge" viewBox="0 0 16 16">
