@@ -1,10 +1,13 @@
-import { useHeroes } from "@/hooks";
+import type { HeroesResponse } from "@/interfaces/hero-response.interface";
 import Hero from "./Hero";
 
-export default function Heroes() {
-  const { data, isLoading, error } = useHeroes();
-  
+type Props = {
+  data: HeroesResponse,
+  isLoading: boolean,
+  error: any
+}
 
+export default function Heroes({ data, isLoading, error }: Props) {
   if(isLoading) {
     return <div>Loading...</div>;
   }

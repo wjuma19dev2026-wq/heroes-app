@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router";
+import { createBrowserRouter, redirect } from "react-router";
 import { HeroLayout } from "./hero/layouts/HeroLayout";
 
 //  Pages
@@ -8,6 +8,10 @@ import SearchPage from "./hero/pages/SearchPage";
 const router = createBrowserRouter([
 	{
 		path: '/',
+		loader: () => redirect('/heroes')
+	},
+	{
+		path: '/heroes',
 		Component: HeroLayout,
 		children: [
 			{
@@ -18,12 +22,13 @@ const router = createBrowserRouter([
 				path: ':heroId',
 				Component: HeroPage
 			},
-			{
-				path: 'search',
-				Component: SearchPage
-			}
-		]
-	}
+			
+		],
+	},
+	{
+		path: '/search',
+		Component: SearchPage
+	},
 ])
 
 export default router

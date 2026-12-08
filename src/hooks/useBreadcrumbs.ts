@@ -1,7 +1,8 @@
 import { useLocation } from "react-router"
 
 const routeNames = {
-	"": 'heroes',
+	"": '',
+	heroes: "heroes",
 	search: 'search'
 }
 
@@ -18,6 +19,6 @@ export const useBreadcrumbs = () => {
 				path
 			},
 		]
-	}, [{ name: 'heroes', path: '/' }])
+	}, [{ name: 'inicio', path: '/' }])
 	
 }

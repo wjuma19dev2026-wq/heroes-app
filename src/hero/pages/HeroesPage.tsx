@@ -1,4 +1,4 @@
-import { Heroes, Stacks } from "@/components";
+import { Stacks } from "@/components";
 import { Breadcrumb, Tabs } from "@/shared";
 
 export default function HeroesPage() {
@@ -12,7 +12,8 @@ export default function HeroesPage() {
 			{/*Tab here*/}
 			<Tabs />
 
-			<Heroes />
+
+			
 
 		</>
 	)

@@ -1,7 +1,19 @@
 import { Outlet } from "react-router"
 import { Jumbotron, Navbar, Pagination } from "@/shared"
+// import { useHeroes } from "@/hooks"
 
 export const HeroLayout = () => {
+
+	// const { data, isLoading, error } =  useHeroes({ category: 'all' })
+
+  // if(isLoading) {
+  //   return <div>Loading...</div>;
+  // }
+
+  // if(error) {
+  //   return <div>Error: {error.message}</div>;
+  // }
+
 	return (
 		<>
 			<header>
@@ -17,7 +29,7 @@ export const HeroLayout = () => {
 			</main>
 
 			<footer className="mt-5" style={{ height: '100px' }}>
-				<Pagination data={Array.from({ length: 50 }).fill('hola')} itemsPerPage={10} />
+				<Pagination />
 			</footer>
 		</>
 	)
