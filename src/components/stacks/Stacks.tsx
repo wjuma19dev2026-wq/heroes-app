@@ -1,11 +1,12 @@
-import Stack from './Stack'
+import { useFavoriteHero } from '@/context/FavoriteHeroContext'
 
 export default function Stacks() {
+	const { favoriteCount } = useFavoriteHero()
+
 	return (
 		<div className="row mt-5">
-
 			{/*total de personajes*/}
-			<div className='col-3'>
+			<div className="col-3">
 				<div className="card">
 					<div className="card-header d-flex flex-row justify-content-between">
 						<p className="mb-0">Total de personajes</p>
@@ -22,21 +23,21 @@ export default function Stacks() {
 			</div>
 
 			{/*favoritos*/}
-			<div className='col-3'>
+			<div className="col-3">
 				<div className="card">
 					<div className="card-header d-flex flex-row justify-content-between">
 						<p className="mb-0">favoritos</p>
-						<i className="bi bi-heart"></i>
+						<i className="bi bi-heart-fill fg-danger"></i>
 					</div>
 					<div className="card-body">
-						<p className="iosevka-bold fg-danger">3</p>
+						<p className="iosevka-bold fg-danger">{favoriteCount}</p>
 						<span className="">18% of total heroes</span>
 					</div>
 				</div>
 			</div>
 
 			{/*fuerte*/}
-			<div className='col-3'>
+			<div className="col-3">
 				<div className="card">
 					<div className="card-header d-flex flex-row justify-content-between">
 						<p className="mb-0">fuerte</p>
@@ -50,7 +51,7 @@ export default function Stacks() {
 			</div>
 
 			{/*inteligente*/}
-			<div className='col-3'>
+			<div className="col-3">
 				<div className="card">
 					<div className="card-header d-flex flex-row justify-content-between">
 						<p className="mb-0">inteligente</p>
