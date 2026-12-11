@@ -23,6 +23,5 @@ export const getHeroes = async ({ offset, limit, category }: Props): Promise<Her
 		image: `${SERVER_URL}/images/${hero.image}`,
 	}))
 
-	console.log(data)
 	return data
 }

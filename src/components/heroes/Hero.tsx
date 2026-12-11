@@ -8,7 +8,6 @@ type Props = {
 export default function Hero({ hero }: Props) {
 	const { favorites, isFavorite, toggleFavorite } = useFavoriteHero()
 
-	console.log(favorites)
 
 	return (
 		<div className="card">
