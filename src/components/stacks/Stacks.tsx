@@ -12,7 +12,7 @@ export default function Stacks() {
   })
 
   if (isLoading) {
-    return <h3>Cargando summary</h3>
+    return <p>Cargando stacks</p>
   }
 
   if (error) {
